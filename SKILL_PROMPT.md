@@ -1,5 +1,7 @@
 # PURPOSE
 
+The Obsidian vault holds the stable rules for creating a skill. It lives at `C:\Games\RobloxStudio\Obsidian\Skills` on Windows and under [`vault/`](vault/Home.md) in this repository. If the vault and SKILL_PROMPT.md disagree, the vault wins.
+
 This prompt is for creating a skill, and it is universal.
 
 A skill is one Roblox VFX ability. This text is the procedure for any ability. It is not one element, not one finished ability, not a chat, and not a form to fill while this file is being saved.
@@ -158,43 +160,13 @@ Adjust event timing, transparency, and sizes until the result matches the plan. 
 
 Compare the result with the plan: layers, timings, transparency, sizes, paths, ZOffset, the mesh or beam, and the secondary effect if the plan has one. Fix whatever does not match. Finish only when the result matches the plan.
 
-## 12. Update the repository you already have
+## Future step
 
-Push the universal prompt only. Do not create an ability first. Do not ask the eight questions. Do not wait for answers. Do not fill the prompt with an element.
+Only when a user later asks for one ability, after the result matches the plan, write `vault/Skills/<slug>.md`, link it from `Skills/Index.md`, commit only that note and the index, and publish one GitHub Release.
 
-You already have full access to this repository. Do not ask the user for an account, a repository name, or public versus private. Do not create a repository. Do not create a token. Do not upload the prompt anywhere else.
+- Tag: `skill/<slug>`
+- Asset: only that skill note
 
-Repository: https://github.com/aqui6615-oss/roblox-vfx-skills-grokED
+Do not attach the vault, the rules, or SKILL_PROMPT.md.
 
-Local repo: `C:\Games\RobloxStudio\roblox-vfx-skills-grokED`
-
-Branch: `main`
-
-The repository already has LICENSE and README.md. Do not delete or rewrite LICENSE.
-
-Update README.md so it says that this repository contains a universal prompt for creating a skill, that a skill is one Roblox VFX ability, that the eight questions are asked only when a user requests an ability, and that the model plans every timing before building that ability. Leave the license notice in place if it is already there.
-
-Create or replace SKILL_PROMPT.md with the full universal prompt, including this purpose and the procedure. No ability is stored in that file.
-
-Commit on main and push with the access you already have. Do not force-push.
-
-If you are not already inside the clone:
-
-```sh
-git clone https://github.com/aqui6615-oss/roblox-vfx-skills-grokED.git
-cd roblox-vfx-skills-grokED
-```
-
-After the files are saved:
-
-```sh
-git add README.md SKILL_PROMPT.md
-git commit -m "Add the universal prompt for creating a VFX skill"
-git push origin main
-```
-
-If the push is rejected, pull main and push again. If access fails, stop and report the error. Do not invent credentials.
-
-When the push succeeds, the universal prompt is at:
-
-https://github.com/aqui6615-oss/roblox-vfx-skills-grokED
+If that tag already exists, stop. Do not delete it.
