@@ -65,7 +65,7 @@ If you change a decision, rewrite the plan before you change the build.
 
 Record all eight answers before building either part. Once the idea is closed, follow the [library rules](vault/Rules/Library.md). Search only [catalog.csv](vault/Library/catalog.csv) for themes in `primary` or `aliases`. Assign a few varied IDs from matching rows to the planned layers using `rbxassetid://` plus the row's `id`. If nothing fits, say so. Mark flipbook layout, frame rate, and mesh scale as unconfirmed.
 
-Choose only themes that fit the closed idea, regardless of which folders exist. Use only `Flipbooks` rows for `ParticleEmitter.Texture`. Vary flipbooks across particle-emitting layers and never use still textures on emitters. Use `Textures` rows for beams and trails. The `Beams` folder contains textures and supplies no flipbooks. Use `Meshes` rows for `MeshPart.MeshId` inside the Ability rig.
+Choose only themes that fit the closed idea. A folder's existence alone never justifies using it. If either `primary` or `aliases` matches `Textures/Beams` or `Flipbooks/Beams`, reserve the ID for beams and trails. No other paths are allowed on a `Beam` or `Trail`. Use the other `Flipbooks` and `Textures` paths for `ParticleEmitter.Texture`, including still textures. Never move a `Flipbooks/Beams` ID to an emitter. Use `Meshes` only for `MeshPart.MeshId` in the Ability rig. Never invent an asset ID.
 
 Keep the **Player** animation free of emitters. Animate the separate **Ability** rig with native Roblox animation, without scripted tweens. Sync both with `Windup`, `Hit`, and `Recover` markers where those moments exist.
 

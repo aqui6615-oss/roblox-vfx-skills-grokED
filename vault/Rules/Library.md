@@ -12,13 +12,15 @@ Use `rbxassetid://` followed by the `id` from the matching row. Never type an ID
 
 ## Asset placement
 
-| Kind | Use |
-| --- | --- |
-| Flipbooks | Use only `Flipbooks` rows for `ParticleEmitter.Texture`. Vary the flipbooks across layers that emit particles. |
-| Textures | Use `Textures` rows for `Beam.Texture` and `Trail.Texture`. |
-| Meshes | Use `Meshes` rows for `MeshPart.MeshId` inside the Ability rig. |
+Check the full path in both `primary` and `aliases`. If either column matches `Textures/Beams` or `Flipbooks/Beams`, reserve that ID for beams and trails.
 
-Never put a still texture on a `ParticleEmitter`. The `Beams` folder groups textures for beams and trails. Its entries do not count as flipbooks. The folder's existence does not require adding a `Beam`.
+| Destination | Allowed catalog paths |
+| --- | --- |
+| `Beam.Texture` and `Trail.Texture` | Only `Textures/Beams` and `Flipbooks/Beams`. Keep a `Flipbooks/Beams` ID on the beam or trail. |
+| `ParticleEmitter.Texture` | All other `Flipbooks` and `Textures` paths, including still textures. Exclude both Beams paths. |
+| `MeshPart.MeshId` in the Ability rig | Only `Meshes` paths. Never use meshes as emitter, beam, or trail textures. |
+
+`Flipbooks/Fire` and `Textures/Magic-Energy` are examples of particle paths. Choose themes only when they fit the closed idea.
 
 The catalog omits flipbook layout, frame rate, and mesh scale. Mark all three as **unconfirmed**. Do not guess them.
 
