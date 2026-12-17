@@ -1,18 +1,32 @@
 # roblox-vfx-skills-grokED
 
-This repository contains a [universal prompt for creating a skill](SKILL_PROMPT.md). A **skill** is one Roblox VFX ability.
-The agent skill at [`skills/roblox-vfx/SKILL.md`](skills/roblox-vfx/SKILL.md) connects an AI to this repository.
+This repository is the public source for one agent skill that creates Roblox VFX abilities. The skill does not contain a finished ability. Rules, the asset catalog, and the procedure stay here on `main`. A visitor installs only the agent skill.
 
-The [Obsidian vault](vault/Home.md) is the stable base for the rules. It lives at `C:\Games\RobloxStudio\Obsidian\Skills` on Windows and under [`vault/`](vault/) in this repository. The vault stays out of Releases. Each finished skill is a GitHub Release tagged `skill/<slug>`.
+## Install
+
+Install the agent skill from the v1 release. Do not download the vault. The installed skill reads the rules and the catalog from this repository.
+
+1. Open the [v1 release](https://github.com/aqui6615-oss/roblox-vfx-skills-grokED/releases/tag/v1).
+2. Download `roblox-vfx.zip`.
+3. Unzip it into a folder named `roblox-vfx`. Check that `SKILL.md` is directly inside that folder. Do not rename the folder.
+4. Copy the folder into the skills directory your agent loads.
+   - **Codex** uses `~/.codex/skills/roblox-vfx/`.
+   - **Claude Code** uses `~/.claude/skills/roblox-vfx/`.
+   - **A project agent** uses the project's skills directory. Keep the path `roblox-vfx/SKILL.md` inside it.
+5. Start a new chat so the agent loads the skill.
+6. Ask for one Roblox VFX ability. The skill asks eight questions and waits. v1 does not include an ability.
+
+## What stays in the repository
+
+- [`skills/roblox-vfx/SKILL.md`](skills/roblox-vfx/SKILL.md) is the agent skill. v1 is a packaged copy of that folder.
+- [`SKILL_PROMPT.md`](SKILL_PROMPT.md) is the procedure.
+- [`vault/`](vault/) holds the [rules](vault/Rules/) and [`catalog.csv`](vault/Library/catalog.csv). It is not part of v1.
+- A later finished Roblox ability is a separate release tagged `skill/<slug>`. That is not v1.
 
 ## Creating an ability
 
-Use [steps 1–11](SKILL_PROMPT.md#1-close-the-idea) for each new ability. The model asks eight questions only when a user requests an ability. It waits for the answers, then plans every timing in writing before building the effect. The answers and plan belong to that ability and stay out of the universal prompt.
-
-## Publishing the prompt
-
-Use [step 12](SKILL_PROMPT.md#12-update-the-repository-you-already-have) to update this repository. Skip the eight questions and the ability build when publishing.
+After the skill is installed, one request creates one ability. The agent asks eight questions only then, waits for all eight answers, and plans every timing before building. The player animation and the ability rig stay separate.
 
 ## License
 
-[MIT License](LICENSE)
+[MIT](LICENSE)
