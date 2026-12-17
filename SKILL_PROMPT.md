@@ -61,6 +61,12 @@ Write the full plan. You invent the timeline and every value. The plan must incl
 
 If you change a decision, rewrite the plan before you change the build.
 
+### Library and animation
+
+Record all eight answers before building either part. Once the idea is closed, follow the [library rules](vault/Rules/Library.md). Search only [catalog.csv](vault/Library/catalog.csv) for themes in `primary` or `aliases`. Assign a few varied IDs from matching rows to the planned layers using `rbxassetid://` plus the row's `id`. If nothing fits, say so. Mark flipbook layout, frame rate, and mesh scale as unconfirmed.
+
+Keep the **Player** animation free of emitters. Animate the separate **Ability** rig with native Roblox animation, without scripted tweens. Sync both with `Windup`, `Hit`, and `Recover` markers where those moments exist.
+
 ## 3. Layers
 
 The system has these layers: Wind, Center, Small, Medium, Large, Smoke, Flashes, Slashes, and Secondary effects.
