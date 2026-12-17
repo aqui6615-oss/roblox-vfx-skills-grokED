@@ -14,11 +14,11 @@ Use `rbxassetid://` followed by the `id` from the matching row. Never type an ID
 
 | Kind | Use |
 | --- | --- |
-| Flipbooks | Images for `ParticleEmitter.Texture`. |
-| Textures | Images for the texture of a `ParticleEmitter`, `Beam`, or `Trail`. |
-| Meshes | Set `MeshPart.MeshId` inside the Ability rig. |
+| Flipbooks | Use only `Flipbooks` rows for `ParticleEmitter.Texture`. Vary the flipbooks across layers that emit particles. |
+| Textures | Use `Textures` rows for `Beam.Texture` and `Trail.Texture`. |
+| Meshes | Use `Meshes` rows for `MeshPart.MeshId` inside the Ability rig. |
 
-The folder named `Beams` groups textures. Its name does not require adding a `Beam`.
+Never put a still texture on a `ParticleEmitter`. The `Beams` folder groups textures for beams and trails. Its entries do not count as flipbooks. The folder's existence does not require adding a `Beam`.
 
 The catalog omits flipbook layout, frame rate, and mesh scale. Mark all three as **unconfirmed**. Do not guess them.
 
